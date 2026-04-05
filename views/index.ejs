@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class = "container">
+    <h1>🍹 Cocktail Generator</h1>
+    <form method = "POST">
+        <button type = "submit">Get drink</button>
+        </form>
+        <% if (drink) {%>
+            <h2><%= drink.strDrink %></h2>
+            <img src = "<%= drink.strDrinkThumb %>" width="200";
+            <% } %>
+
+            <% if(error) { %>
+                <p><%= error %></p>
+                <% } %>
+                </div>
+
+</body>
+</html>

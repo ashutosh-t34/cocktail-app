@@ -1,0 +1,71 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: #2c2c54;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Button */
+button {
+  background: #ff7f50;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #ff5722;
+  transform: scale(1.05);
+}
+
+/* Drink Card */
+h2 {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* Image */
+img {
+  margin-top: 15px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 250px;
+}
+
+/* Error */
+p {
+  margin-top: 15px;
+  color: #ff4d4d;
+  font-weight: bold;
+}
